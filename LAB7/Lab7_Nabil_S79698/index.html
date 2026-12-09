@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NABIL IRFAN | Portfolio & Maklumat</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Font Awesome untuk Ikon Media Sosial -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- =========================================
+       3. SIDE NAVIGATION BUTTONS
+       ========================================= -->
+  <nav class="side-nav" aria-label="Navigasi Seksyen">
+    <a href="#hero"><i class="fa fa-home"></i> Utama</a>
+    <a href="#profile"><i class="fa fa-user"></i> Maklumat</a>
+    <a href="#gallery"><i class="fa fa-images"></i> Projek</a>
+    <a href="#skills"><i class="fa fa-tasks"></i> Kemajuan</a>
+    <a href="#faq"><i class="fa fa-question-circle"></i> Soalan Lazim</a>
+    <a href="#login-section"><i class="fa fa-sign-in-alt"></i> Log Masuk</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+
+    <!-- =========================================
+         1. TRANSPARENT IMAGE TEXT (HERO SECTION)
+         ========================================= -->
+    <section id="hero" class="hero-container">
+      <img src="https://picsum.photos/1200/500?random=1" alt="Latar belakang portfolio">
+      <div class="overlay-text">
+        <h1>NABIL IRFAN</h1>
+        <p>Maklumat Peribadi, Portfolio & Pembangunan Web Interaktif</p>
+      </div>
+    </section>
+
+    <!-- =========================================
+         5. PROFILE CARD (MAKLUMAT)
+         ========================================= -->
+    <section id="profile" class="content-section">
+      <h2>Maklumat Diri</h2>
+      <div class="profile-card">
+      <img src="nabil.jpg" alt="NABIL IRFAN" class="profile-image">
+        <h3 class="profile-name">NABIL IRFAN</h3>
+        <p class="profile-title">Pelajar Sains Komputer & Pembangun Web</p>
+        <p class="profile-education">Universiti Malaysia Terengganu (UMT)</p>
+        <p class="profile-bio">Berminat dalam pembangunan laman web moden, reka bentuk antaramuka responsif, serta aplikasi interaktif menggunakan HTML, CSS dan JavaScript.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Laman Web"><i class="fa fa-globe"></i></a>
+          <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <a href="#login-section" class="contact-btn">Hubungi Saya</a>
+      </div>
+    </section>
+
+    <!-- =========================================
+         4. AUTOMATIC SLIDESHOW
+         ========================================= -->
+    <section id="gallery" class="content-section">
+      <h2>Galeri Projek</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://picsum.photos/900/400?random=3" alt="Projek 1">
+          <div class="slide-caption">Projek 1: Sistem Pengurusan Maklumat Pelajar</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://picsum.photos/900/400?random=4" alt="Projek 2">
+          <div class="slide-caption">Projek 2: Laman Web Portfolio Responsif</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://picsum.photos/900/400?random=5" alt="Projek 3">
+          <div class="slide-caption">Projek 3: Aplikasi Web Interaktif JavaScript</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         6. PROGRESS BAR
+         ========================================= -->
+    <section id="skills" class="content-section">
+      <h2>Kemajuan Projek Semasa</h2>
+      <p>Tekan butang di bawah untuk melihat status kemajuan tugasan Lab 7:</p>
+      <div class="progress-wrapper">
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar">0%</div>
+        </div>
+        <div class="progress-controls">
+          <button id="increase-progress" class="btn-primary">Tambah Kemajuan (+10%)</button>
+          <button id="reset-progress" class="btn-secondary">Set Semula</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         7. COLLAPSIBLE SECTIONS (SOALAN LAZIM)
+         ========================================= -->
+    <section id="faq" class="content-section">
+      <h2>Maklumat Tambahan & Soalan Lazim</h2>
+
+      <div class="collapsible-item">
+        <button class="collapsible">Apakah kemahiran utama Nabil Irfan? <span class="icon">+</span></button>
+        <div class="collapsible-content">
+          <p>Kemahiran utama merangkumi HTML5, CSS3, JavaScript, reka bentuk web responsif, dan pembangunan antaramuka pengguna (UI).</p>
+        </div>
+      </div>
+
+      <div class="collapsible-item">
+        <button class="collapsible">Apakah kursus yang sedang diambil? <span class="icon">+</span></button>
+        <div class="collapsible-content">
+          <p>Sedang mengikuti kursus Pembangunan Web (CSF3133) yang memfokuskan kepada elemen web dinamik dan interaktif.</p>
+        </div>
+      </div>
+
+      <div class="collapsible-item">
+        <button class="collapsible">Bagaimana cara untuk menghubungi Nabil Irfan? <span class="icon">+</span></button>
+        <div class="collapsible-content">
+          <p>Anda boleh menghubungi melalui pautan media sosial di bahagian Maklumat Diri atau log masuk ke portal di bawah.</p>
+        </div>
+      </div>
+    </section>
+
+   <!-- =========================================
+         2. FORM ON IMAGE (LOG MASUK)
+         ========================================= -->
+    <section id="login-section" class="form-bg-container">
+      <img src="https://picsum.photos/1200/600?random=6" alt="Latar belakang borang">
+      <div class="form-container">
+        <h2>Log Masuk Portal</h2>
+        <form id="portal-form" action="#" method="post">
+          <label for="email">E-mel</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan e-mel anda" required>
+
+          <label for="password">Kata Laluan</label>
+          <input type="password" id="password" name="password" placeholder="Masukkan kata laluan" required>
+
+          <button type="submit">Log Masuk</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

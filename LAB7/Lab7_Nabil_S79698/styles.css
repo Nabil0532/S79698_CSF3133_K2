@@ -1,0 +1,456 @@
+/* =========================================
+   GLOBAL STYLES & SMOOTH SCROLLING
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================================
+   3. SIDE NAVIGATION
+   ========================================= */
+.side-nav {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 180px;
+  background-color: #1e293b;
+  padding: 15px 10px;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+
+.side-nav a {
+  display: block;
+  color: #f8fafc;
+  text-decoration: none;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background-color: #334155;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.side-nav a:last-child {
+  margin-bottom: 0;
+}
+
+.side-nav a i {
+  margin-right: 8px;
+  width: 16px;
+  text-align: center;
+}
+
+.side-nav a:hover {
+  background-color: #3b82f6;
+  transform: translateX(4px);
+}
+
+/* Main Content Layout */
+.main-content {
+  margin-left: 200px;
+  padding: 20px 30px;
+}
+
+.content-section {
+  background: #ffffff;
+  padding: 40px 30px;
+  margin: 30px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.content-section h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+  font-size: 26px;
+}
+
+/* =========================================
+   1. TRANSPARENT IMAGE TEXT (HERO)
+   ========================================= */
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hero-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.55); /* Semi-transparent background */
+  color: #ffffff;
+  padding: 25px 40px;
+  border-radius: 10px;
+  text-align: center;
+  width: 80%;
+  max-width: 650px;
+}
+
+.overlay-text h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.overlay-text p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* =========================================
+   5. PROFILE CARD
+   ========================================= */
+.profile-card {
+  width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  text-align: center;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #3b82f6;
+  margin-bottom: 12px;
+}
+
+.profile-name {
+  font-size: 22px;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.profile-title {
+  font-size: 14px;
+  color: #3b82f6;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.profile-education {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.social-links {
+  margin: 15px 0;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #475569;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #3b82f6;
+}
+
+.contact-btn {
+  display: inline-block;
+  background: #1e293b;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #3b82f6;
+}
+
+/* =========================================
+   4. AUTOMATIC SLIDESHOW
+   ========================================= */
+.slideshow-container {
+  position: relative;
+  max-width: 800px;
+  height: 380px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.slide {
+  display: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.fade {
+  animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* =========================================
+   6. PROGRESS BAR
+   ========================================= */
+.progress-wrapper {
+  max-width: 600px;
+  margin: 20px auto 0;
+}
+
+.progress-container {
+  width: 100%;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 32px;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #10b981;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 32px;
+  text-align: center;
+  border-radius: 20px;
+  transition: width 0.4s ease-in-out;
+}
+
+.progress-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #ffffff;
+  transition: background 0.3s ease;
+}
+
+.btn-primary {
+  background: #10b981;
+}
+
+.btn-primary:hover {
+  background: #059669;
+}
+
+.btn-secondary {
+  background: #64748b;
+}
+
+.btn-secondary:hover {
+  background: #475569;
+}
+
+/* =========================================
+   7. COLLAPSIBLE SECTIONS
+   ========================================= */
+.collapsible-item {
+  max-width: 700px;
+  margin: 0 auto 12px;
+  text-align: left;
+}
+
+.collapsible {
+  width: 100%;
+  background-color: #3b82f6;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.collapsible:hover {
+  background-color: #2563eb;
+}
+
+.collapsible-content {
+  display: none;
+  padding: 15px 20px;
+  background-color: #f1f5f9;
+  border-radius: 0 0 6px 6px;
+  margin-top: 2px;
+  color: #334155;
+}
+
+/* =========================================
+   2. FORM ON IMAGE
+   ========================================= */
+.form-bg-container {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  margin: 30px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form-bg-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.form-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  width: 340px;
+  text-align: left;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+.form-container label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 11px;
+  background-color: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+  background-color: #059669;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (MOBILE & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+  .side-nav {
+    position: static;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .side-nav a {
+    margin-bottom: 0;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .overlay-text h1 {
+    font-size: 26px;
+  }
+
+  .form-container {
+    width: 90%;
+  }
+}
