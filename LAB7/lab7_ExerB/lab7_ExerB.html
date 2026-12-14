@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Fixed Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Page Content -->
+    <main class="main-content">
+        <!-- Banner with Transparent Text Overlay -->
+        <header class="banner">
+            <img src="banner" alt="Students exercising at KampusFit">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Strong, Stay Active, Build Community</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is a student-led fitness club dedicated to promoting a healthy and active
+                campus lifestyle. Whether you are a beginner or an experienced athlete, we offer
+                guided group workouts, strength training, and outdoor conditioning sessions every week.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach" class="section">
+            <h2>Meet Our Coach</h2>
+            <div class="profile-card">
+                <img src="nabil_sado.png" alt="Coach Daniel Hakim" class="profile-img">
+                <h3>Nabil Irfan</h3>
+                <p class="coach-title">Head Strength &amp; Conditioning Coach</p>
+                <p class="coach-desc">
+                    Certified personal trainer with 6 years of experience helping university students
+                    build strength, endurance, and sustainable workout habits.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                </div>
+                <button type="button" class="contact-btn" id="contactBtn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Join Section with Progress Bar & Form on Image -->
+        <section id="join" class="section">
+            <h2>Join KampusFit</h2>
+
+            <!-- Form Completion Progress Bar -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar">0%</div>
+                </div>
+                <p id="readyMsg" class="ready-msg"></p>
+            </div>
+
+            <!-- Sign-Up Form Placed Over Background Image -->
+            <div class="form-bg">
+                <form id="signupForm" class="signup-form">
+                    <h3>Membership Sign-Up</h3>
+
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="weight-training">Weight Training</option>
+                        <option value="cardio">Cardio &amp; HIIT</option>
+                        <option value="calisthenics">Calisthenics</option>
+                        <option value="running">Campus Running Group</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Register Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

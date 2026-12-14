@@ -1,0 +1,263 @@
+/* Global Styles & Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #222;
+    background-color: #f9f9f9;
+}
+
+/* Fixed Side Navigation */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #111;
+    padding-top: 30px;
+    z-index: 100;
+}
+
+.sidenav a {
+    display: block;
+    color: #fff;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.sidenav a:hover {
+    background-color: #e53935;
+    color: #fff;
+}
+
+/* Main Content Offset so Navigation Never Covers Content */
+.main-content {
+    margin-left: 180px;
+}
+
+.section {
+    padding: 40px 30px;
+}
+
+/* Transparent Image Text Banner */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 20px 35px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px;
+    font-size: 36px;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    max-width: 340px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    padding: 25px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.coach-title {
+    color: #666;
+    font-weight: bold;
+    margin: 4px 0 12px;
+}
+
+.coach-desc {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.social-links {
+    margin-bottom: 18px;
+}
+
+.social-links a {
+    color: #e53935;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.contact-btn {
+    background-color: #111;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #e53935;
+}
+
+/* Progress Bar Above the Form */
+.progress-wrapper {
+    max-width: 600px;
+    margin-bottom: 15px;
+}
+
+.progress-container {
+    background-color: #e0e0e0;
+    height: 26px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background-color: #4caf50;
+    height: 100%;
+    width: 0;
+    color: #fff;
+    text-align: center;
+    line-height: 26px;
+    font-weight: bold;
+    transition: width 0.3s ease;
+}
+
+.ready-msg {
+    color: #2e7d32;
+    font-weight: bold;
+    min-height: 20px;
+    margin: 8px 0 0;
+}
+
+/* Form Placed Over Background Image */
+.form-bg {
+    background-image: url("form-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-form {
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 25px 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+}
+
+.signup-form h3 {
+    margin-top: 0;
+}
+
+.signup-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.signup-form input,
+.signup-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #e53935;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #c62828;
+}
+
+/* Responsive Layout for Screens Narrower than 768px */
+@media screen and (max-width: 768px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding-top: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .sidenav a {
+        padding: 12px 16px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .form-bg {
+        padding: 20px 10px;
+    }
+
+    .signup-form {
+        padding: 20px 16px;
+        max-width: 100%;
+    }
+}
