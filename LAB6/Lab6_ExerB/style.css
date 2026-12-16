@@ -1,0 +1,75 @@
+/* Page layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #1b4f72;
+}
+
+/* Form container */
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    max-width: 350px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px 0;
+    box-sizing: border-box;
+}
+
+/* Button styling with hover effect */
+button {
+    padding: 8px 14px;
+    background-color: #2e86c1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 6px;
+    margin-top: 6px;
+}
+
+button:hover {
+    background-color: #1b4f72;
+}
+
+/* Result text */
+#result, #checkedTime {
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+/* Grade table styling */
+table {
+    border-collapse: collapse;
+    margin-top: 15px;
+    width: 260px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #1b4f72;
+    color: white;
+}
