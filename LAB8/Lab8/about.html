@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureTech Solutions | About Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/zephyr/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" class="me-2">
+                    <rect width="24" height="24" rx="6" fill="#0d9488"/>
+                    <path d="M7 17V7H16V9.5H9.8V11.5H14.5V14H9.8V17H7Z" fill="white"/>
+                </svg>
+                FutureTech Solutions
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-banner text-white text-center py-5">
+        <div class="container">
+            <h1 class="fw-bold">About FutureTech Solutions</h1>
+            <p class="lead mb-0">Empowering organizations with practical, forward-thinking technology.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <section class="row align-items-center g-4 mb-5">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-3">Who We Are</h2>
+                <p class="lh-lg">
+                    Founded by a team of software engineers and cloud architects, FutureTech Solutions is an
+                    IT consulting startup dedicated to helping businesses modernize legacy systems and adopt
+                    secure digital workflows.
+                </p>
+                <p class="lh-lg text-muted">
+                    We partner closely with founders, operations teams, and IT leaders to turn complex technical
+                    challenges into reliable, maintainable solutions.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm bg-light p-4">
+                    <h4 class="fw-bold text-primary">Our Mission</h4>
+                    <p class="mb-3">
+                        To make enterprise-grade IT strategy, cloud computing, and cybersecurity accessible
+                        to growing businesses.
+                    </p>
+                    <h4 class="fw-bold text-primary">Our Vision</h4>
+                    <p class="mb-0">
+                        To become Southeast Asia's most trusted digital transformation partner for startups and SMEs.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values Accordion (Interactive Bootstrap Component) -->
+        <section class="mt-5">
+            <h2 class="fw-bold text-center mb-4">Our Core Values</h2>
+            <div class="accordion mx-auto" id="valuesAccordion" style="max-width: 780px;">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#val1">
+                            Innovation with Purpose
+                        </button>
+                    </h2>
+                    <div id="val1" class="accordion-collapse collapse show" data-bs-parent="#valuesAccordion">
+                        <div class="accordion-body">
+                            We recommend proven, modern tools that solve real business problems rather than chasing hype.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#val2">
+                            Security by Design
+                        </button>
+                    </h2>
+                    <div id="val2" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+                        <div class="accordion-body">
+                            Every architecture and application we build prioritizes data privacy and resilience from day one.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#val3">
+                            Client Transparency
+                        </button>
+                    </h2>
+                    <div id="val3" class="accordion-collapse collapse" data-bs-parent="#valuesAccordion">
+                        <div class="accordion-body">
+                            Clear timelines, honest estimates, and regular progress demos keep every stakeholder aligned.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">&copy; <span id="currentYear"></span> FutureTech Solutions. All rights reserved.</p>
+            <small class="text-secondary">Kuala Lumpur, Malaysia &middot; hello@futuretech.my</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>

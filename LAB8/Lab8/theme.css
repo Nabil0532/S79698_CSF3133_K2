@@ -1,0 +1,49 @@
+/* Custom brand colors overriding Bootstrap defaults */
+:root {
+    --bs-primary: #0d9488;
+    --bs-primary-rgb: 13, 148, 136;
+}
+
+.btn-primary {
+    background-color: #0d9488;
+    border-color: #0d9488;
+}
+
+.btn-primary:hover {
+    background-color: #0f766e;
+    border-color: #0f766e;
+}
+
+.text-primary {
+    color: #0d9488 !important;
+}
+
+.bg-primary {
+    background-color: #0d9488 !important;
+}
+
+/* Hero and page banner gradients */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #0d9488 100%);
+}
+
+.page-banner {
+    background: linear-gradient(135deg, #1e293b 0%, #0f766e 100%);
+}
+
+/* Subtle hover animation on feature and service cards */
+.feature-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Active navigation link highlight */
+.navbar-dark .navbar-nav .nav-link.active {
+    color: #2dd4bf;
+    font-weight: 600;
+}
