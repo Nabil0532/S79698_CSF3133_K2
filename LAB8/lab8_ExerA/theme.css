@@ -1,0 +1,152 @@
+/* Override Bootstrap 5 theme variables */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--bs-body-color);
+}
+
+/* Brand font for headings and navbar brand */
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Sticky navigation bar */
+.resort-navbar {
+  background-color: var(--brand);
+  box-shadow: 0 2px 10px rgba(11, 60, 73, 0.18);
+}
+
+.resort-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.resort-navbar .nav-link:hover,
+.resort-navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+/* Branded accent button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #DDA030;
+  border-color: #DDA030;
+  color: var(--brand-dark);
+}
+
+/* Hero carousel slides */
+.hero-slide {
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 60%, #0E7490 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(135deg, #164E63 0%, #0E7490 55%, #0B3C49 100%);
+}
+
+.hero-title,
+.hero-subtitle {
+  color: #FFFFFF;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Section styling */
+.section-sand {
+  background-color: var(--brand-sand);
+}
+
+.section-heading {
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.heading-underline {
+  width: 56px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* Room cards */
+.room-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(11, 60, 73, 0.14);
+}
+
+.room-card-featured {
+  border: 2px solid var(--brand);
+}
+
+.room-img {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-1 {
+  background-image: linear-gradient(135deg, #8EC5D6 0%, #0E7490 100%);
+}
+
+.room-img-2 {
+  background-image: linear-gradient(135deg, #F2B544 0%, #0E7490 100%);
+}
+
+.room-img-3 {
+  background-image: linear-gradient(135deg, #BFD7EA 0%, #0B3C49 100%);
+}
+
+.badge-accent {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+/* Footer */
+.resort-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+}
